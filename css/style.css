@@ -503,8 +503,8 @@ button {
     letter-spacing: 2px;
 }
 
-.section-heading h2,
-.about-content h2 {
+.section-heading :is(h1, h2),
+.about-content :is(h1, h2) {
     max-width: 800px;
 
     font-size: clamp(34px, 4vw, 55px);
@@ -516,8 +516,8 @@ button {
     letter-spacing: -2px;
 }
 
-.section-heading h2 span,
-.about-content h2 span {
+.section-heading :is(h1, h2) span,
+.about-content :is(h1, h2) span {
     color: var(--muted);
 }
 
@@ -872,7 +872,7 @@ button {
     align-self: center;
 }
 
-.team-content h3 {
+.team-content :is(h2, h3) {
     color: #ffffff;
 
     font-size: 25px;
@@ -947,7 +947,7 @@ button {
     font-weight: 700;
 }
 
-.service-card h3 {
+.service-card :is(h2, h3) {
     margin-top: 70px;
 
     font-size: 20px;
@@ -1171,7 +1171,7 @@ button {
     margin-bottom: 20px;
 }
 
-.contact-content h2 {
+.contact-content :is(h1, h2) {
     font-size: clamp(42px, 6vw, 75px);
 
     line-height: 1;
@@ -1181,7 +1181,7 @@ button {
     letter-spacing: -3px;
 }
 
-.contact-content h2 span {
+.contact-content :is(h1, h2) span {
     color: var(--green);
 }
 
@@ -1869,8 +1869,8 @@ button {
         margin-bottom: 45px;
     }
 
-    .section-heading h2,
-    .about-content h2 {
+    .section-heading :is(h1, h2),
+    .about-content :is(h1, h2) {
         font-size: 38px;
     }
 
@@ -1941,7 +1941,7 @@ button {
         height: 220px;
     }
 
-    .team-content h3 {
+    .team-content :is(h2, h3) {
         font-size: 21px;
     }
 
@@ -1994,7 +1994,7 @@ button {
 
     /* CONTATO */
 
-    .contact-content h2 {
+    .contact-content :is(h1, h2) {
         font-size: 43px;
 
         letter-spacing: -2px;
@@ -2118,7 +2118,7 @@ button {
     }
 
 
-    .contact-content h2 {
+    .contact-content :is(h1, h2) {
         font-size: 43px;
 
         letter-spacing: -2px;
@@ -2174,11 +2174,11 @@ body {
     background: #080909;
 }
 
-.section-heading h2,
-.about-content h2,
+.section-heading :is(h1, h2),
+.about-content :is(h1, h2),
 .why-viehs-heading h2,
-.team-content h3,
-.service-card h3,
+.team-content :is(h2, h3),
+.service-card :is(h2, h3),
 .process-item h3,
 .project-info h3,
 .project-gallery-intro h2 {
@@ -2244,7 +2244,7 @@ body {
     border-color: rgba(135, 173, 56, 0.6);
 }
 
-.service-card h3 {
+.service-card :is(h2, h3) {
     margin-top: 54px;
     font-size: 22px;
 }
@@ -2278,7 +2278,7 @@ body {
     border-top: 3px solid var(--green);
 }
 
-.contact-content h2,
+.contact-content :is(h1, h2),
 .contact-content p {
     color: #ffffff;
 }
@@ -2337,7 +2337,7 @@ body {
     max-width: 980px;
 }
 
-.about-content h2 {
+.about-content :is(h1, h2) {
     max-width: 900px;
     margin: 0 0 24px;
     color: #f5f5f2;
@@ -2347,7 +2347,7 @@ body {
     letter-spacing: -2.6px;
 }
 
-.about-content h2 span {
+.about-content :is(h1, h2) span {
     display: block;
     color: #aeb4af;
 }
@@ -2596,7 +2596,7 @@ body {
     font-weight: 700;
 }
 
-.service-card h3 {
+.service-card :is(h2, h3) {
     margin-top: 18px;
     color: #f1f2f0;
     font-size: 19px;
@@ -2976,7 +2976,7 @@ body {
     padding-bottom: 48px;
 }
 
-.about-page .about-content h2 {
+.about-page .about-content :is(h1, h2) {
     max-width: 850px;
     margin-bottom: 16px;
     font-size: clamp(38px, 4.3vw, 55px);
@@ -3124,14 +3124,14 @@ body {
     stroke: currentColor;
 }
 
-.contact-content h2 {
+.contact-content :is(h1, h2) {
     max-width: 960px;
     margin: auto;
     font-size: clamp(36px, 5vw, 64px);
     line-height: 1.08;
 }
 
-.contact-content h2 span {
+.contact-content :is(h1, h2) span {
     color: var(--green);
 }
 
@@ -3178,7 +3178,7 @@ body {
     .hero-stat { gap: 9px; }
     .hero-stat span { font-size: 9px; }
     .hero-socials { bottom: 120px; }
-    .about-page .about-content h2 { font-size: 38px; }
+    .about-page .about-content :is(h1, h2) { font-size: 38px; }
 }
 
 .why-viehs-card:hover,
@@ -3311,7 +3311,7 @@ button:hover {
         grid-row: auto;
     }
 
-    .about-content h2 {
+    .about-content :is(h1, h2) {
         font-size: clamp(34px, 9vw, 48px);
         letter-spacing: -1.5px;
     }
@@ -3539,7 +3539,7 @@ button:hover {
     transform: rotate(-2deg) translateY(-3px);
 }
 
-.team-content h3 {
+.team-content :is(h2, h3) {
     font-size: clamp(19px, 1.7vw, 25px);
     letter-spacing: -0.03em;
 }
@@ -3626,7 +3626,7 @@ button:hover {
     background: rgba(135, 173, 56, 0.12);
 }
 
-.service-card h3 {
+.service-card :is(h2, h3) {
     position: relative;
     z-index: 1;
     margin-top: auto;
@@ -3664,7 +3664,7 @@ button:hover {
         padding: 18px;
     }
     .team-photo { width: 100%; max-width: 260px; height: 270px; margin: 0 auto; }
-    .team-content h3 { font-size: 22px; }
+    .team-content :is(h2, h3) { font-size: 22px; }
     .services-grid { grid-template-columns: 1fr; }
     .service-card { min-height: 275px; padding: 24px; }
     .about-commitment { grid-template-columns: 44px minmax(0, 1fr) 78px; }
@@ -3679,7 +3679,7 @@ button:hover {
     .service-icon { transition: none; }
 }
 
-.about-content h2 { max-width: 1050px; font-size: clamp(38px, 5.2vw, 68px); line-height: 1.03; }
+.about-content :is(h1, h2) { max-width: 1050px; font-size: clamp(38px, 5.2vw, 68px); line-height: 1.03; }
 .footer-inner { grid-template-columns: 1.15fr .8fr 1fr 1.1fr; gap: clamp(22px, 3.5vw, 44px); }
 .footer-brand .footer-quote { max-width: 280px; margin-top: 10px; color: #c3c7c3; font-size: 12px; font-style: normal; line-height: 1.6; }
 .footer-inner h3 { margin-bottom: 12px; }
@@ -3763,7 +3763,7 @@ body {
     max-width: none;
 }
 
-.about-content h2 {
+.about-content :is(h1, h2) {
     max-width: none;
     margin-bottom: 16px;
     font-size: clamp(32px, 3.35vw, 44px);
@@ -3772,7 +3772,7 @@ body {
     font-weight: 600;
 }
 
-.about-content h2 span {
+.about-content :is(h1, h2) span {
     display: block;
 }
 
@@ -3861,7 +3861,7 @@ body {
     border-radius: 48% 48% 8px 8px / 34% 34% 8px 8px;
 }
 
-.team-content h3 {
+.team-content :is(h2, h3) {
     font-size: clamp(14px, 1.35vw, 17px);
     line-height: 1.15;
     letter-spacing: -0.35px;
@@ -3946,7 +3946,7 @@ body {
     font-size: 11px;
 }
 
-.service-card h3 {
+.service-card :is(h2, h3) {
     margin-top: 4px;
     font-size: 18px;
     line-height: 1.25;
@@ -4001,7 +4001,7 @@ body {
     .about-container { grid-template-columns: 1fr; column-gap: 0; row-gap: 20px; }
     .about-container > .section-label,
     .about-content { grid-column: 1; }
-    .about-content h2 { font-size: clamp(32px, 7vw, 42px); }
+    .about-content :is(h1, h2) { font-size: clamp(32px, 7vw, 42px); }
     .about-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .about-metric { border-right: 1px solid var(--border); }
     .about-metric:nth-child(2n) { border-right: 0; }
@@ -4214,7 +4214,7 @@ body {
     }
 
     .standalone-main .section-heading { margin-bottom: 28px; }
-    .standalone-main .section-heading h2 { font-size: clamp(32px, 8vw, 44px); line-height: 1.08; }
+    .standalone-main .section-heading :is(h1, h2) { font-size: clamp(32px, 8vw, 44px); line-height: 1.08; }
     .team-page .team-grid { grid-template-columns: 1fr; gap: 12px; }
     .team-page .team-card { grid-template-columns: 72px minmax(0, 1fr); min-height: 132px; padding: 12px; }
     .team-page .team-photo { width: 66px; height: 96px; }
@@ -4223,7 +4223,7 @@ body {
     .services-page .service-card:nth-child(2) { border-right: 0; }
     .services-page .service-card:nth-child(-n + 2) { border-bottom: 1px solid var(--border); }
     .contact-page .contact-content { padding-inline: 0; }
-    .contact-page .contact-content h2 { font-size: clamp(34px, 8vw, 48px); }
+    .contact-page .contact-content :is(h1, h2) { font-size: clamp(34px, 8vw, 48px); }
     .footer-inner { grid-template-columns: 1fr 1fr; gap: 28px 22px; }
     .footer-brand { grid-column: 1 / -1; }
     .mobile-nav .mobile-nav-quote {
